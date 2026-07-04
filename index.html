@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Members Area | +150 Basketball Training Videos</title>
+  
+  <!-- Preconnect to Google Fonts and load stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/members.css">
+</head>
+<body>
+
+  <!-- Top Dashboard Header -->
+  <header class="members-header">
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        🏀 Basketball<span>Pro</span>
+      </a>
+      
+      <!-- Real-time Progress Tracking -->
+      <div class="progress-section">
+        <div class="progress-text" id="progress-text">
+          Training Progress: <span>0 of 150</span> (0%)
+        </div>
+        <div class="progress-bar-container">
+          <div class="progress-bar-fill" id="progress-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Grid App Layout -->
+  <main class="members-main">
+    
+    <!-- Sidebar: 6 Basketball Training Categories -->
+    <nav class="sidebar-nav" id="sidebar-nav">
+      <!-- Generated Dynamically by JS -->
+    </nav>
+    
+    <!-- Main Content Area: Video Player & List of active exercises -->
+    <div class="content-area">
+      
+      <!-- Video Detail Panel -->
+      <div class="video-section">
+        <div class="video-container">
+          <!-- Video Mockup Placeholder with play button -->
+          <div class="video-placeholder" id="video-placeholder" onclick="playVideo()">
+            <div class="play-btn-overlay">
+              <svg viewBox="0 0 24 24" width="32" height="32">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+          </div>
+          <video id="video-player" controls autoplay style="width: 100%; height: 100%; display: none; border: none; background: #000;"></video>
+          <iframe id="video-iframe" style="width: 100%; height: 100%; display: none; border: none; background: #000;" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div style="text-align: center; margin-top: 0.5rem; font-size: 0.85rem;">
+          <a id="external-video-link" href="#" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 0.25rem;">
+            If the video does not load locally, click here to watch on YouTube ↗
+          </a>
+        </div>
+        
+        <div class="video-info">
+          <div class="video-title-wrap">
+            <h2 class="video-title" id="video-title">Loading Workout...</h2>
+            <div class="video-meta-tags">
+              <span class="meta-tag difficulty" id="video-difficulty">Beginner</span>
+              <span class="meta-tag" id="video-duration">0 min</span>
+            </div>
+          </div>
+          
+          <p class="video-desc" id="video-desc">Select a workout from the sidebar to begin.</p>
+          
+          <div class="instruction-steps">
+            <h4>📋 Tactical Step-by-Step</h4>
+            <ol id="instruction-list">
+              <!-- Generated Dynamically by JS -->
+            </ol>
+          </div>
+          
+          <!-- Complete Button -->
+          <button class="video-complete-btn" id="complete-btn" onclick="toggleComplete()">
+            Mark as Completed
+          </button>
+        </div>
+      </div>
+      
+      <!-- Playlist Sidebar Panel -->
+      <section class="playlist-section">
+        <div class="playlist-header">
+          <h3>Exercise List</h3>
+          <p>Select a workout to view the instructional video</p>
+        </div>
+        <div class="exercise-list" id="exercise-list">
+          <!-- Generated Dynamically by JS -->
+        </div>
+      </section>
+      
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="members-footer">
+    <p>&copy; 2026 BasketballPro. All rights reserved. Exclusive Student Access Panel.</p>
+  </footer>
+
+  <!-- App Main Logic -->
+  <script src="js/members.js"></script>
+</body>
+</html>
